@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Python Flask</title>
+  </head>
+  <body>
+    <a href="/" style="padding-right: 10px" ;>Home</a>
+    <a href="/tech" style="padding-right: 10px">Tech</a>
+    <a href="/myid" style="padding-right: 10px">My id</a>
+    <a href="/draw/3" style="padding-right: 10px">Draw</a>
+    <a href="/sum/12/34" style="padding-right: 10px">Sum</a>
+    <a href="/concat/xx/yy" style="padding-right: 10px">Concat</a>
+    <h1>Autonomous Vehicles</h1>
+    <p>
+      Autonomous Vehicles (AVs), or self-driving cars, are a revolutionary
+      technology designed to operate without constant human control by employing
+      AI in conjunction with a sophisticated system of sensors—including
+      cameras, radar, and LiDAR—to accurately perceive the surrounding
+      environment. This system functions by having the sensors continuously
+      collect data, which the central AI unit then processes and uses to make
+      real-time decisions, sending commands to the vehicle's controls to follow
+      all traffic rules. The widespread adoption of AVs is expected to deliver
+      significant benefits, notably reducing accidents caused by human error and
+      giving passengers more free time during commutes, though the technology
+      remains under continuous development with the industry striving toward
+      achieving Level 5 (Full Automation), which is projected to fundamentally
+      change the future of transportation.
+    </p>
+    <img
+      style="width: 500px"
+      src="{{ url_for('static', filename='AVs.jpeg') }}"
+      alt="Tha Phae Gate Area"
+    />
+  </body>
+</html>

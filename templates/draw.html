@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Python Flask</title>
+  </head>
+  <body>
+    <a href="/" style="padding-right: 10px" ;>Home</a>
+    <a href="/tech" style="padding-right: 10px">Tech</a>
+    <a href="/myid" style="padding-right: 10px">My id</a>
+    <a href="/draw/3" style="padding-right: 10px">Draw</a>
+    <a href="/sum/12/34" style="padding-right: 10px">Sum</a>
+    <a href="/concat/xx/yy" style="padding-right: 10px">Concat</a>
+    <ul>
+        {% for number in result %}
+        <p>{{ number }}</p>
+        {% endfor %}
+    </ul>
+  </body>
+</html>
